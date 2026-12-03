@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Track daily protein intake on your phone. The log stays on this device." />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#efece3" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#11140f" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Protein Log</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <style>
+      html { background: #efece3; color: #1c1e16; }
+      @media (prefers-color-scheme: dark) {
+        html { background: #11140f; color: #f3f1e6; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app">
+      <header id="topbar" class="topbar"></header>
+      <main id="main" class="main"><p class="boot">Loading your log…</p></main>
+      <nav id="tabbar" class="tabbar" aria-label="Sections"></nav>
+    </div>
+    <div id="overlay"></div>
+    <noscript>Protein Log needs JavaScript. Your data still stays on this device.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

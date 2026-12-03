@@ -48,7 +48,7 @@ test('capture phone screens', async ({ page }) => {
     buffer: Buffer.from(JSON.stringify(backup)),
   });
   await page.getByRole('button', { name: 'Replace' }).click();
-  await expect(page.getByTestId('progress-grams')).toHaveText('86.5');
+  await expect(page.getByTestId('progress-grams')).toHaveText('80.5');
   await expect(page.getByRole('status')).toHaveCount(0);
   await page.evaluate(() => document.fonts.ready);
   await page.screenshot({ path: 'test-results/screenshots/today.png', fullPage: false });

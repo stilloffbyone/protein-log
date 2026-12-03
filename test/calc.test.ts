@@ -141,7 +141,7 @@ describe('entries', () => {
     expect(food).toBeTruthy();
     const now = new Date(2026, 11, 3, 23, 30, 0);
     const logged = entryFromFood(food!, 2, ' shake ', '2026-12-03', now, 'e1');
-    expect(logged.protein_g).toBe(37);
+    expect(logged.protein_g).toBe(25);
     expect(logged.food_name).toBe('Protein powder');
     expect(logged.note).toBe('shake');
     expect(logged.date_key).toBe('2026-12-03');
@@ -165,7 +165,7 @@ describe('seed foods', () => {
       ['Beef', '1/3 lb', 25],
       ['Yogurt', '1 cup', 20],
       ['Cheddar', '100 g', 25],
-      ['Protein powder', '1 scoop', 18.5],
+      ['Protein powder', '1 scoop', 12.5],
       ['Beef stick', '1 stick', 10],
       ['Egg', '1 egg', 6],
       ['Beef jerky', '1 serving', 10],

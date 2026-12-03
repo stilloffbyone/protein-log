@@ -11,7 +11,7 @@ export const SEED_DEFINITIONS = [
   ['Beef', '1/3 lb', 25],
   ['Yogurt', '1 cup', 20],
   ['Cheddar', '100 g', 25],
-  ['Protein powder', '1 scoop', 18.5],
+  ['Protein powder', '1 scoop', 12.5],
   ['Beef stick', '1 stick', 10],
   ['Egg', '1 egg', 6],
   ['Beef jerky', '1 serving', 10],
